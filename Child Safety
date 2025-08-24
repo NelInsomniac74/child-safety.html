@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>FishSmart Child Safety Standards</title>
+</head>
+<body>
+  <h1>FishSmart Child Safety Standards</h1>
+  <p>
+    FishSmart is a social app designed for fishermen to share catches, trips, and experiences. 
+    While the app encourages community sharing, protecting children online is a top priority.
+  </p>
+
+  <h2>Our Commitment</h2>
+  <ul>
+    <li>FishSmart is <strong>not directed to children under 13</strong>, and accounts for children under 13 are not permitted.</li>
+    <li>We actively monitor and take action against any harmful, abusive, or exploitative content.</li>
+    <li>Users can <strong>report inappropriate content</strong> or behavior through in-app reporting or by contacting us at: <a href="mailto:riaan.n05@gmail.com">riaan.n05@gmail.com</a>.</li>
+  </ul>
+
+  <h2>Legal Compliance</h2>
+  <p>
+    FishSmart complies with all applicable child safety laws and regulations, including reporting 
+    requirements to regional and national authorities if necessary.
+  </p>
+
+  <h2>Contact</h2>
+  <p>
+    If you have questions about our child safety practices, please contact us at:  
+    <a href="mailto:riaan.n05@gmail.com">riaan.n05@gmail.com</a>
+  </p>
+</body>
+</html>
